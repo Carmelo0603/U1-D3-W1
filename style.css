@@ -1,0 +1,94 @@
+body {
+  width: 100%;
+}
+
+#logo-head {
+  width: 200px;
+}
+
+header {
+  width: 100%;
+  text-align: center;
+  padding: 2%;
+}
+
+#head {
+  font-size: 12px;
+  background-color: #fdfbf1;
+  width: 100%;
+  padding: 1% 0;
+  border: #ffd877;
+}
+
+span {
+  color: #004d4c;
+  text-decoration: underline;
+}
+
+#sezione-1,
+#sezione-2 {
+  text-align: center;
+}
+
+#titolo-sezione-1,
+#paragrafo-sezion-1 {
+  margin: 0;
+}
+
+#titolo-sezione-1 {
+  text-align: center;
+}
+#focaccia-foto {
+  width: 500px;
+  margin-top: 1%;
+  border-radius: 6px;
+  padding: 0;
+  align-items: center;
+}
+
+#featured {
+  text-align: left;
+  padding-left: 15%;
+  font-size: 11px;
+  padding-top: 7%;
+}
+
+#tittolo-sezione-2 {
+  margin: 0;
+}
+
+#tittolo-sezione-2 {
+  color: rgb(197, 40, 40);
+}
+#link-1 a {
+  text-decoration: none;
+  text-decoration: underline;
+  color: rgb(112, 181, 181);
+  margin: 0;
+}
+p#link-1 {
+  margin: 0;
+}
+
+#ingredienti-1 li,
+#ingredienti-2 li {
+  padding: 1% 0;
+  font-weight: 100;
+}
+
+.bordi {
+  color: rgb(112, 181, 181);
+}
+
+#paragrafo-metodo,
+#lista-singola {
+  margin: 0;
+}
+
+#paragrafo-metodo {
+  padding: 0 6%;
+}
+
+main {
+  padding: 0 30%;
+}
